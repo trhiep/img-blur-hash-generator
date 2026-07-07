@@ -1,0 +1,13 @@
+{
+  "Information": [
+    "This file specifies default values for the AWS Lambda CloudFormation deployment tool."
+  ],
+  "profile": "default",
+  "region": "ap-southeast-1",
+  "configuration": "Release",
+  "framework": "net6.0",
+  "function-runtime": "dotnet6",
+  "function-memory-size": 512,
+  "function-timeout": 30,
+  "function-handler": "ImageBlurHashGenerator::ImageBlurHashGenerator.Function::FunctionHandler"
+}
